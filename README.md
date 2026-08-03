@@ -27,7 +27,7 @@ This repository demonstrates how to build a production-ready RAG application whi
 * ⚙️ Modular and production-ready architecture
 
 # 🏗️ System Architecture
-
+```text
                          User
                            │
                            ▼
@@ -62,7 +62,6 @@ This repository demonstrates how to build a production-ready RAG application whi
                                               ▼
                                   Monitoring Dashboard
 ```
-
 ---
 
 # 🛠️ Tech Stack
@@ -253,26 +252,55 @@ PYTHONPATH=. uv run streamlit run streamlit_app.py
 <tr>
 <td align="center">
 <b>Home Page</b><br>
-<img src="image/homepage.png" width="350">
+<img src="image/homepage.png" width="300">
 </td>
 
 <td align="center">
 <b>Chat Assistant</b><br>
 <img src="image/chat_assistant.png" width="350">
 </td>
-</tr>
 
-<tr>
 <td align="center">
 <b>Result</b><br>
 <img src="image/result_search.png" width="350">
 </td>
+</tr>
 
+<tr>
 <td align="center">
 <b>Monitoring</b><br>
 <img src="image/monitoring_1.png" width="350">
 </td>
+
+<td align="center">
+<b>Latency-Token</b><br>
+<img src="image/latency_token.png" width="350">
+</td>
+
+<td align="center">
+<b>Question-Documents</b><br>
+<img src="image/Question_Doc.png" width="350">
+</td>
 </tr>
+
+<tr>
+<td align="center">
+<b>Model Usage</b><br>
+<img src="image/model_usage.png" width="350">
+</td>
+
+<td align="center">
+<b>Rag Evaluation</b><br>
+<img src="image/rag_eval.png" width="350">
+</td>
+
+<td align="center">
+<b>LogFire</b><br>
+<img src="image/logfire.png" width="350">
+</td>
+</tr>
+
+
 </table>
 
 # 🚀 Future Improvements
