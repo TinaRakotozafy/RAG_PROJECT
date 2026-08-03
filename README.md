@@ -249,8 +249,31 @@ PYTHONPATH=. uv run streamlit run streamlit_app.py
 
 # 📷 Screenshots
 
-Home page
-![Chat](image/homepage.png)
+<table>
+<tr>
+<td align="center">
+<b>Home Page</b><br>
+<img src="image/homepage.png" width="350">
+</td>
+
+<td align="center">
+<b>Chat Assistant</b><br>
+<img src="image/chat_assistant.png" width="350">
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<b>Result</b><br>
+<img src="image/result_search.png" width="350">
+</td>
+
+<td align="center">
+<b>Monitoring</b><br>
+<img src="image/monitoring_1.png" width="350">
+</td>
+</tr>
+</table>
 
 # 🚀 Future Improvements
 
