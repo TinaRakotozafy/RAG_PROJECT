@@ -109,10 +109,13 @@ This makes the entire project fully open source while preserving realistic enter
 paymentops-ai/
 
 ├── data/
-│   ├── documents/
-│   ├── embeddings/
-│   └── evaluation/
+│   ├── evaluation/
+│   ├── knowledge_base/
+│   └── processed/
+│── image/
 │
+|__ models/
+|
 ├── pages/
 │   ├── 1_💬_Chat.py
 │   ├── 2_📊_Monitoring.py
@@ -125,7 +128,8 @@ paymentops-ai/
 │   ├── monitoring/
 │   ├── rag/
 │   ├── retrieval/
-│   └── utils/
+│   |── ingestion/
+|   └── generation/
 │
 ├── streamlit_app.py
 ├── Dockerfile
