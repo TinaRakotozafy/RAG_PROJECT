@@ -1,0 +1,12 @@
+.git
+.venv
+__pycache__
+.pytest_cache
+.vscode
+*.pyc
+*.pyo
+*.pyd
+
+paymentops_monitoring.duckdb
+
+.env

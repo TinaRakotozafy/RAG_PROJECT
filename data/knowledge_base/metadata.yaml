@@ -1,0 +1,16 @@
+project: PaymentOps AI Assistant
+version: 1.0
+language: English
+
+document_format: markdown
+
+domain:
+  - Digital Payments
+  - Wallet Operations
+  - Payment Processing
+  - Fraud Detection
+  - Customer Support
+  - KYC
+  - AML
+
+generated: true

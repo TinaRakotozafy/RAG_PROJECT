@@ -1,0 +1,25 @@
+[
+    {
+        "question": "How do I activate my wallet?",
+        "score": 1.0,
+        "answer": "To activate your wallet, you will receive a verification code via SMS or email after registering for a wallet account. You need to enter this code and set up a PIN or password to activate your account. If you have already received an activation code, it is valid for 24 hours. If you enter the wrong code, you will be prompted to try again, and if you enter the wrong code multiple times, your account may be locked.",
+        "sources": [
+            "wallet_activation.md",
+            "wallet_suspension.md",
+            "wallet_creation.md",
+            "payment_faq.md",
+            "kyc_verification.md"
+        ]
+    },
+    {
+        "question": "How is KYC verification performed?",
+        "score": 0.6666666666666666,
+        "answer": "KYC verification is performed through robust verification methods, such as biometric verification, and requires customers to provide valid identification documents, such as a national ID or passport.",
+        "sources": [
+            "kyc_verification.md",
+            "wallet_creation.md",
+            "p2p_transfer_process.md",
+            "payment_faq.md"
+        ]
+    }
+]

@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+
+  paymentops-ai:
+
+    build: .
+
+    container_name: paymentops-ai
+
+    ports:
+      - "8501:8501"
+
+    env_file:
+      - .env
+
+    volumes:
+      - ./data:/app/data
+      - ./paymentops_monitoring.duckdb:/app/paymentops_monitoring.duckdb

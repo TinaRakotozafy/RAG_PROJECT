@@ -1,0 +1,41 @@
+[project]
+name = "paymentops-ai"
+version = "0.1.0"
+description = "RAG assistant for mobile money and digital payment operations"
+readme = "README.md"
+authors = [
+    { name = "TinaRakotozafy", email = "48348436+TinaRakotozafy@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "dlt[duckdb,parquet]>=1.29.1",
+    "gitsource>=0.0.5",
+    "groq>=1.6.0",
+    "logfire>=4.39.0",
+    "markdownify>=1.2.3",
+    "minsearch>=0.2.0",
+    "numpy>=2.5.1",
+    "onnxruntime>=1.28.0",
+    "plotly>=6.9.0",
+    "python-dotenv>=1.2.2",
+    "pyyaml>=6.0.3",
+    "requests>=2.34.2",
+    "streamlit>=1.60.0",
+    "tokenizers>=0.23.1",
+    "tqdm>=4.70.0",
+]
+
+[project.scripts]
+paymentops-ai = "paymentops_ai.main:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "huggingface-hub>=1.25.1",
+    "jupyter>=1.1.1",
+]

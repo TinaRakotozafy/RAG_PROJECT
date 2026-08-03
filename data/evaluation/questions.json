@@ -1,0 +1,18 @@
+[
+    {
+        "question": "How do I activate my wallet?",
+        "expected_keywords": [
+            "activation",
+            "verification",
+            "PIN"
+        ]
+    },
+    {
+        "question": "How is KYC verification performed?",
+        "expected_keywords": [
+            "identity",
+            "documents",
+            "verification"
+        ]
+    }
+]
